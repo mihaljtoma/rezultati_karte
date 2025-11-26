@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:background="@android:color/white"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".StatisticsFragment"
+   >
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginBottom="120dp"
+        >
+
+
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/autoCompleteTextViewStat"
+        android:id="@+id/searchButton"
+
+        android:layout_alignParentRight="true"
+        android:backgroundTint="@color/colorPrimaryBased"
+        android:src="@drawable/ic_search"
+        android:layout_marginRight="20dp"
+        android:layout_marginTop="40dp"/>
+
+        <com.google.android.material.floatingactionbutton.FloatingActionButton
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:visibility="gone"
+            android:layout_below="@+id/autoCompleteTextViewStat"
+            android:id="@+id/goBackButton"
+            android:layout_alignParentLeft="true"
+            android:backgroundTint="@color/colorPrimaryBased"
+            android:src="@drawable/ic_undo"
+            android:layout_marginLeft="20dp"
+            android:layout_marginTop="40dp"/>
+    <AutoCompleteTextView
+        android:visibility="gone"
+        android:id="@+id/autoCompleteTextViewStat"
+        android:layout_width="260dp"
+        android:layout_height="wrap_content"
+        android:hint="Enter Username"
+        android:layout_marginTop="40dp"
+        android:layout_marginStart="30dp"
+        android:layout_marginRight="60dp"
+        android:layout_marginEnd="16dp"
+        android:completionThreshold="1" />
+
+
+
+    <Button
+        android:visibility="gone"
+        android:layout_toRightOf="@+id/autoCompleteTextViewStat"
+        android:fontFamily="@font/aldrich"
+        android:layout_alignParentRight="true"
+        android:background="@drawable/button_flash_effect"
+        android:textFontWeight="800"
+        android:textColor="@color/colorPrimaryDark"
+        android:textSize="15sp"
+        android:id="@+id/btnAddPlayerStat"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginRight="30dp"
+        android:layout_marginTop="40dp"
+        android:text="+"/>
+
+
+    <Switch
+        android:id="@+id/switch1"
+        android:layout_marginTop="55dp"
+        android:layout_centerHorizontal="true"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:visibility="visible"
+        android:layout_below="@+id/btnAddPlayerStat"
+         />
+
+    <TextView
+
+        android:id="@+id/txtswitch1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_toRightOf="@+id/switch1"
+        android:layout_below="@id/btnAddPlayerStat"
+        android:layout_marginTop="55dp"
+        android:text="Only shown"
+        android:textSize="16sp"/>
+
+    <TextView
+
+        android:id="@+id/txtswitch2"
+        android:layout_marginRight="5dp"
+
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_toLeftOf="@+id/switch1"
+        android:layout_below="@id/btnAddPlayerStat"
+        android:layout_marginTop="55dp"
+        android:text="All players"
+        android:textSize="16sp"/>
+    <TextView
+        android:id="@+id/tvAddedPlayersStat"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/switch1"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="16dp"
+        android:visibility="gone"
+        android:text="Added Players:"
+        android:textSize="16sp"/>
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginRight="20dp"
+        android:layout_marginTop="55dp"
+        android:id="@+id/spinnerGameType3"
+        android:layout_weight=".28"
+        android:layout_marginHorizontal="90dp"
+        android:layout_below="@+id/tvAddedPlayersStat"
+        android:background="@drawable/background"
+        android:orientation="horizontal">
+
+        <Spinner
+            android:id="@+id/spinnerGameType2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_centerVertical="true"
+            android:layout_gravity="center"
+            android:background="@android:color/transparent"
+            android:gravity="center"
+            android:layout_marginLeft="5dp"
+            android:spinnerMode="dropdown" />
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentRight="true"
+            android:layout_centerVertical="true"
+            android:layout_gravity="center"
+            android:paddingRight="5dp"
+            android:src="@drawable/drop" />
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentLeft="true"
+            android:layout_centerVertical="true"
+            android:layout_gravity="center"
+            android:paddingLeft="5dp"
+            android:src="@drawable/drop" />
+    </RelativeLayout>
+
+
+        <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+            android:layout_width="match_parent"
+            android:layout_height="300dp"
+            android:layout_marginTop="20dp"
+            android:layout_below="@+id/spinnerGameType3"
+            android:id="@+id/customViewsLin"
+            android:layout_marginHorizontal="20dp"
+            android:visibility="gone"
+            android:orientation="vertical"
+            >
+            <com.google.android.material.tabs.TabLayout
+                android:id="@+id/tab_layout"
+                android:layout_marginHorizontal="60dp"
+                app:tabIconTint="@color/black"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:tabGravity="fill"
+                app:tabMode="fixed"/>
+
+            <androidx.viewpager.widget.ViewPager
+                android:id="@+id/view_pager"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_weight="1" />
+
+        </LinearLayout>
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recycler_view_players_stat"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/customViewsLin"
+        android:layout_marginTop="20dp"
+        android:padding="-20dp"
+        android:scrollbars="vertical" />
+
+<com.google.android.material.floatingactionbutton.FloatingActionButton
+    android:id="@+id/btnAddToFilteredPlayers"
+    android:layout_width="wrap_content"
+    android:visibility="gone"
+    android:layout_height="wrap_content"
+    android:layout_centerHorizontal="true"
+    android:layout_alignParentBottom="true"
+    android:backgroundTint="@color/colorPrimaryBased"
+    android:src="@drawable/ic_check"
+    android:layout_marginBottom="30dp"/>
+
+    </RelativeLayout>
+
+
+
+</RelativeLayout>

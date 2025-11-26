@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="colorPrimary">#FFD580</color>
+    <color name="colorPrimary2">#F97B00</color>
+    <color name="colorPrimaryBased">#FFD580</color>
+    <color name="colorPrimaryBased2">#FFA500</color>
+    <color name="colorPrimaryDark">#FF8C00</color> <!-- Darker shade of orange for the status bar -->
+    <color name="colorAccent">#FF4081</color>
+    <color name="lightOrange">#FFD580</color>
+    <color name="startColor">#918F8F</color>
+    <color name="endColor">#FFD580</color>
+
+    <color name="colorPlayer1">#FF5733</color>
+    <color name="colorPlayer2">#C70039</color>
+    <color name="colorPlayer3">#FFC300</color>
+    <color name="colorPlayer4">#900C3F</color>
+    <color name="colorPlayer5">#FF5733</color>
+    <color name="colorPlayer6">#FF5733</color>
+
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android">
+    <string-array name="game_types_array2">
+        <item>SVE</item>
+        <item>BRIŠKULA</item>
+        <item>TREŠETA</item>
+        <item>MEKSIKO</item>
+        <item>REMI</item>
+        <item>TABLA</item>
+        <item>CATAN</item>
+    </string-array>
+</PreferenceScreen>

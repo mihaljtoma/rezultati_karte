@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/LauncherFragment">
+
+    <fragment
+        android:id="@+id/StatisticsFragment"
+        android:name="com.example.partiekarte.StatisticsFragment"
+        android:label="Statistika"
+        tools:layout="@layout/fragment_statitistics">
+
+        <action
+            android:id="@+id/action_SecondFragment_to_FirstFragment"
+            app:destination="@id/PartieFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/PartieFragment"
+        android:name="com.example.partiekarte.PartieFragment"
+        android:label="Partie"
+        tools:layout="@layout/fragment_partie">
+
+        <action
+            android:id="@+id/action_FirstFragment_to_SecondFragment"
+            app:destination="@id/StatisticsFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/LauncherFragment"
+        android:name="com.example.partiekarte.LauncherFragment"
+        android:label=""
+        tools:layout="@layout/fragment_launcher">
+
+    </fragment>
+    <fragment
+        android:id="@+id/PlayerFragment"
+        android:name="com.example.partiekarte.PlayerFragment"
+        android:label="Igraci"
+        tools:layout="@layout/fragment_player">
+
+    </fragment>
+    <action
+        android:id="@+id/action_firstFragment_to_secondFragment"
+        app:destination="@id/StatisticsFragment" />
+    <action
+        android:id="@+id/action_secondFragment_to_firstFragment"
+        app:destination="@id/PartieFragment" />
+</navigation>

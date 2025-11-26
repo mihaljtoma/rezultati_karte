@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/PartieFragment"
+        android:title="Partie"
+        android:icon="@drawable/ic_group" />
+    <item
+        android:id="@+id/StatisticsFragment"
+        android:title="Statistika"
+        android:icon="@drawable/ic_stat" />
+    <item
+        android:id="@+id/PlayerFragment"
+        android:title="Igraci"
+        android:icon="@drawable/ic_person" />
+
+</menu>

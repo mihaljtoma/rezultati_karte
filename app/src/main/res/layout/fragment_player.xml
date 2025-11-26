@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:background="@color/white"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:paddingTop="30dp"
+    tools:context=".PlayerFragment"
+    >
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginBottom="120dp"
+
+        >
+
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:visibility="gone"
+        android:id="@+id/deletePlayer"
+       android:layout_alignParentBottom="true"
+
+        android:layout_marginBottom="30dp"
+        android:layout_centerHorizontal="true"
+        android:backgroundTint="@color/colorPrimaryBased"
+        android:src="@drawable/ic_delete"
+        />
+
+    <EditText
+        android:id="@+id/edit_text_username"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+android:visibility="gone"
+        android:hint="Username"
+        android:layout_marginTop="30dp"
+        android:layout_marginHorizontal="70dp"
+        android:inputType="text"/>
+
+    <EditText
+        android:id="@+id/edit_text_name"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="70dp"
+        android:visibility="gone"
+
+
+        android:layout_below="@id/edit_text_username"
+        android:layout_marginTop="16dp"
+        android:hint="Name"
+        android:inputType="text"/>
+
+    <EditText
+        android:id="@+id/edit_text_lastname"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="70dp"
+        android:visibility="gone"
+
+
+        android:layout_below="@id/edit_text_name"
+        android:layout_marginTop="16dp"
+        android:hint="Lastname"
+        android:inputType="text"/>
+
+    <Switch
+
+        android:id="@+id/switchPlayer1"
+        android:layout_marginTop="25dp"
+android:layout_centerHorizontal="true"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:visibility="gone"
+        android:layout_below="@+id/edit_text_lastname"
+
+        />
+
+    <TextView
+        android:visibility="gone"
+
+        android:id="@+id/txtswitchPlayer1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_toRightOf="@+id/switchPlayer1"
+        android:layout_below="@id/edit_text_lastname"
+        android:layout_marginTop="25dp"
+        android:text="Z"
+        android:textSize="16sp"/>
+
+    <TextView
+        android:visibility="gone"
+
+        android:id="@+id/txtswitchPlayer2"
+        android:layout_marginRight="5dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_toLeftOf="@+id/switchPlayer1"
+        android:layout_below="@id/edit_text_lastname"
+        android:layout_marginTop="25dp"
+        android:text="M"
+        android:textSize="16sp"/>
+
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+       android:visibility="gone"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:id="@+id/button_save"
+        android:layout_toRightOf="@+id/txtswitchPlayer1"
+        android:backgroundTint="@color/colorPrimaryBased"
+        android:src="@drawable/ic_add_person"
+        android:layout_below="@id/edit_text_lastname"
+        android:layout_marginLeft="30dp"
+        android:layout_marginTop="15dp"
+        />
+
+    <ImageView
+        android:visibility="gone"
+        android:layout_width="150dp"
+        android:layout_height="150dp"
+        android:src="@mipmap/trash"
+        android:id="@+id/btnDelete2"
+        android:layout_below="@id/button_save"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="56dp"
+
+        />
+
+
+    <androidx.recyclerview.widget.RecyclerView
+
+        android:id="@+id/recycler_view_players"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@+id/btnDelete2"
+        android:layout_marginTop="20dp"
+        android:padding="-20dp"
+        android:scrollbars="vertical" />
+
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/btnOpenAddPlayer"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_alignParentEnd="true"
+        android:layout_marginEnd="50dp"
+        android:layout_marginBottom="40dp"
+        android:backgroundTint="@color/colorPrimaryBased"
+        android:src="@drawable/ic_add"
+        />
+    </RelativeLayout>
+</RelativeLayout>

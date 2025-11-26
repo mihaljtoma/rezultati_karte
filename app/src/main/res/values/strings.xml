@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">UpisRezultati</string>
+    <string-array name="game_types_array">
+        <item>BRIŠKULA</item>
+        <item>TREŠETA</item>
+        <item>MEKSIKO</item>
+        <item>REMI</item>
+        <item>TABLA</item>
+        <item>CATAN</item>
+    </string-array>
+    <string-array name="game_types_array2">
+        <item>SVE</item>
+        <item>BRIŠKULA</item>
+        <item>TREŠETA</item>
+        <item>MEKSIKO</item>
+        <item>REMI</item>
+        <item>TABLA</item>
+        <item>CATAN</item>
+    </string-array>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+</resources>
